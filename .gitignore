@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
+runs/
+checkpoints/
+datasets/images/
+datasets/metadata/
+datasets/sampling/
+.cache/
+.env
+.env.*
+*.log
+.DS_Store
