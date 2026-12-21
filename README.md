@@ -12,9 +12,13 @@ PairStyle transfers the appearance change demonstrated by a before-and-after ref
 
 ### PairStyle outputs
 
-The reference pair demonstrates the edit applied to the query image. The examples come from the paper’s style-change comparison and its supplementary zero-shot evaluation on ImgEdit.
-
 ![Three PairStyle results for golden-hour lighting, comic-book architecture, and a monochrome ink treatment transferred from a snowy street scene to a dessert photograph. Each panel shows the reference edit above the query and PairStyle output.](assets/pairstyle-results.jpg)
+
+### Makeup transfer examples
+
+![Three makeup edits from left to right: vivid multicolor makeup, blue eyeshadow, and metallic gold face paint.](assets/pairstyle-makeup-gallery.jpg)
+
+<!-- Source: metadata/makeup_v2_train.json, zero-based indices 261, 418, and 85. -->
 
 ### Source video examples
 
