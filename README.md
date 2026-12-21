@@ -1,6 +1,36 @@
 # PairStyle
 
+**Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance**
+
+![arXiv coming soon](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?logo=arxiv&logoColor=white)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-ffcc4d?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/bingjie/pairstyle_dataset/tree/main)
+[![Hugging Face Weights](https://img.shields.io/badge/Hugging%20Face-Weights-2767b0?logo=huggingface&logoColor=white)](https://huggingface.co/bingjie/PairStyle/blob/main/pairstyle.safetensors)
+
 PairStyle transfers the appearance change demonstrated by a before-and-after reference pair to a new image.
+
+## Qualitative results
+
+### PairStyle outputs
+
+The reference pair demonstrates the edit applied to the query image. The examples come from the paper’s style-change comparison and its supplementary zero-shot evaluation on ImgEdit.
+
+![Three PairStyle results for golden-hour lighting, comic-book architecture, and a monochrome ink treatment transferred from a snowy street scene to a dessert photograph. Each panel shows the reference edit above the query and PairStyle output.](assets/pairstyle-results.jpg)
+
+### Source video examples
+
+Six clips from the video collection illustrate changes in season, weather, and rendering style. Each panel aligns three original frames with their stylized counterparts. [Browse the source video archives](https://huggingface.co/datasets/bingjie/edited_videos/tree/main/ue_filter).
+
+![Three aligned frame pairs for each of six edits: autumn foliage, winter snow, rain, mist, oil painting, and black-and-white comic rendering. Original frames are above the corresponding stylized frames.](assets/pairstyle-video-gallery.jpg)
+
+<!-- Source clips in selected_v1.zip.
+     AncientRuins_ep8_2025-11-17-21-57-50, clip_007.mp4 and clip_007/style_020.mp4.
+     ModularNeighborhood_ep29_2025-11-23-14-05-30, clip_004.mp4 and clip_004/style_013.mp4.
+     Colosseum_Desert_ep24_2025-11-16-03-50-00, clip_008.mp4 and clip_008/style_010.mp4.
+     InteriorDemo_NEW_ep32_2025-11-17-20-39-17, clip_005.mp4 and clip_005/style_004.mp4.
+     ModularNeighborhood_ep21_2025-11-23-13-29-11, clip_002.mp4 and clip_002/style_009.mp4.
+     Source clip in selected_v1_ys.zip.
+     ModularSciFiVillage_ep31_2025-11-23-17-34-14, clip_004.mp4 and clip_004/style_013.mp4.
+-->
 
 ## Environment
 
