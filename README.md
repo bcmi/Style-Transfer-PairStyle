@@ -135,3 +135,19 @@ DATA_ROOT=/path/to/images OUTPUT_DIR="$PWD/runs/infer" \
 ```
 
 Use `makeup` for makeup transfer. Set `CHECKPOINT` to select a compatible checkpoint.
+
+## Citation
+
+If you use PairStyle in your research, please cite our paper.
+
+```bibtex
+@misc{gao2026pairstyle,
+  title         = {Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance},
+  author        = {Gao, Bingjie and Chang, Shuochen and Liu, Qingyang and Yang, Shuai and Guo, Fengjun and Niu, Li},
+  year          = {2026},
+  eprint        = {2612.35264},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.35264}
+}
+```
