@@ -2,7 +2,7 @@
 
 **Pairwise-Guided Image Stylization with Dual-Path Pairwise Guidance**
 
-[![arXiv](https://img.shields.io/badge/arXiv-Coming%20Soon-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35264)
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35264)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-ffcc4d?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/bingjie/pairstyle_dataset/tree/main)
 [![Hugging Face Weights](https://img.shields.io/badge/Hugging%20Face-Weights-2767b0?logo=huggingface&logoColor=white)](https://huggingface.co/bingjie/PairStyle/blob/main/pairstyle.safetensors)
 
